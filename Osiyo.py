@@ -1,1 +1,3 @@
 print("Salom")
+
+print("Osiyo")

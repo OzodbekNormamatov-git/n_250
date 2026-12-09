@@ -1,1 +1,5 @@
-print ("Assalomu aleykum")
+print("Salom")
+
+print("Osiyo")
+
+print("World")

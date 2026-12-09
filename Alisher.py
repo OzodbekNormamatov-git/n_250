@@ -1,0 +1,1 @@
+print("Ustoz qachon tatil")

@@ -1,6 +1,7 @@
 #include <stdio.h>
+#include <string.h>
 int main(){
-int pincode=1234,p,balans=9200,num;
+    int pincode=1234,p,balans=9200,num;
     for(int i=1; i<=3; i++){
         printf("\nPincodeni kiriting, shep >>> \n");
         scanf("%d",&p);
